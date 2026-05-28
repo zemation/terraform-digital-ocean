@@ -1,0 +1,10 @@
+# Copy this to terraform.tfvars and fill in real values.
+# terraform.tfvars is gitignored — never commit your API token.
+
+do_token        = "YOUR_DIGITALOCEAN_API_TOKEN"
+ssh_key_name    = "SSH_KEY_STORED_IN_DIGITAL_OCEAN"
+droplet_name    = "YOUR_DIGITAL_OCEAN_DROPLET_NAME"
+droplet_image   = "ubuntu-24-04-x64"
+droplet_size    = "s-1vcpu-1gb"
+region          = "nyc3"
+sysinfo_version = "v1.0.0"
